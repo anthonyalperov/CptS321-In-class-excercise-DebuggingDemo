@@ -7,7 +7,9 @@ You’ll start with the existing C# project and a sample set of scores. Your goa
 ## Run the starter project in Microsoft Visual Studio
 
 1. Clone or download this repository.
-2. In Visual Studio, choose **Open a project or solution** and open the solution (`.sln`) or C# project (`.csproj`) file.
+2. Open the `.sln` or `.csproj` file in your IDE:
+   - **Visual Studio:** Choose *Open a project or solution*, then select the `.sln` or `.csproj` file and press **F5** (or click **Start**) to run with the debugger attached.
+   - **JetBrains Rider:** Open the `.sln` or `.csproj` file directly from Rider, then click **Debug** (or press **Shift + F9** / **Ctrl + D** depending on your keymap) to run with the debugger attached.
 3. Click the green **Start** button or press **F5** to run the app with the debugger attached.
 
 ## What we’ll try in class
